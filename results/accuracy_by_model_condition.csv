@@ -1,0 +1,5 @@
+model,baseline,paraphrase,formatting,instruction_position,irrelevant_context
+Gemini,100.0,100.0,100.0,100.0,100.0
+Qwen,100.0,100.0,98.0,100.0,100.0
+GPT-OSS-20B,100.0,96.0,100.0,100.0,100.0
+GPT-OSS-120B,96.0,98.0,96.0,98.0,98.0

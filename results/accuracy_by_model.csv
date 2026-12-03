@@ -1,0 +1,5 @@
+model,responses,correct,errors,accuracy_%,ci_low_%,ci_high_%
+Gemini,250,250,0,100.0,98.5,100.0
+Qwen,250,249,1,99.6,97.8,99.9
+GPT-OSS-20B,250,248,2,99.2,97.1,99.8
+GPT-OSS-120B,250,243,7,97.2,94.3,98.6

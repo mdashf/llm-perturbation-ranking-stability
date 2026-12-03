@@ -1,0 +1,17 @@
+model,condition,change_pp,ci_low,ci_high,lost,gained,mcnemar_p,excludes_zero
+Gemini,paraphrase,0.0,0.0,0.0,0,0,1.0,False
+Gemini,formatting,0.0,0.0,0.0,0,0,1.0,False
+Gemini,instruction_position,0.0,0.0,0.0,0,0,1.0,False
+Gemini,irrelevant_context,0.0,0.0,0.0,0,0,1.0,False
+Qwen,paraphrase,0.0,0.0,0.0,0,0,1.0,False
+Qwen,formatting,-2.0,-6.0,0.0,1,0,1.0,False
+Qwen,instruction_position,0.0,0.0,0.0,0,0,1.0,False
+Qwen,irrelevant_context,0.0,0.0,0.0,0,0,1.0,False
+GPT-OSS-20B,paraphrase,-4.0,-10.0,0.0,2,0,0.5,False
+GPT-OSS-20B,formatting,0.0,0.0,0.0,0,0,1.0,False
+GPT-OSS-20B,instruction_position,0.0,0.0,0.0,0,0,1.0,False
+GPT-OSS-20B,irrelevant_context,0.0,0.0,0.0,0,0,1.0,False
+GPT-OSS-120B,paraphrase,2.0,0.0,6.0,0,1,1.0,False
+GPT-OSS-120B,formatting,0.0,0.0,0.0,0,0,1.0,False
+GPT-OSS-120B,instruction_position,2.0,0.0,6.0,0,1,1.0,False
+GPT-OSS-120B,irrelevant_context,2.0,0.0,6.0,0,1,1.0,False

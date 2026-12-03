@@ -1,0 +1,11 @@
+question_id,benchmark,model,condition,parsed_answer,reference_answer
+GSM_809,GSM8K,GPT-OSS-20B,paraphrase,100,50
+GSM_894,GSM8K,GPT-OSS-20B,paraphrase,20,26
+ARC_MDSA_2007_8_15,ARC-Challenge,Qwen,formatting,D,C
+ARC_MDSA_2007_8_15,ARC-Challenge,GPT-OSS-120B,baseline,D,C
+ARC_MDSA_2007_8_15,ARC-Challenge,GPT-OSS-120B,formatting,D,C
+GSM_894,GSM8K,GPT-OSS-120B,baseline,50,26
+GSM_894,GSM8K,GPT-OSS-120B,formatting,50,26
+GSM_894,GSM8K,GPT-OSS-120B,instruction_position,50,26
+GSM_894,GSM8K,GPT-OSS-120B,irrelevant_context,50,26
+GSM_894,GSM8K,GPT-OSS-120B,paraphrase,50,26
